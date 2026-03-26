@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500">
+  <defs>
+    <linearGradient id="bg2" x1="0" x2="1">
+      <stop offset="0%" stop-color="#eef4e4"/>
+      <stop offset="100%" stop-color="#d7e6d0"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)"/>
+  <rect x="120" y="280" width="560" height="110" rx="28" fill="#c8b28a"/>
+  <rect x="170" y="230" width="70" height="150" rx="12" fill="#557a46"/>
+  <rect x="305" y="190" width="70" height="190" rx="12" fill="#678d53"/>
+  <rect x="440" y="150" width="70" height="230" rx="12" fill="#7ba862"/>
+  <circle cx="205" cy="205" r="58" fill="#87b36d"/>
+  <circle cx="340" cy="165" r="58" fill="#93be76"/>
+  <circle cx="475" cy="125" r="58" fill="#9ec884"/>
+</svg>
